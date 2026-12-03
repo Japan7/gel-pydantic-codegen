@@ -39,7 +39,7 @@ class Generator:
     jinja_env = Environment(loader=FileSystemLoader(Path(__file__).parent))
 
     def __init__(self):
-        self._client = gel.create_client()  # type: ignore
+        self._client = gel.create_client()
 
     def process_directory(self, directory: Path, *, parallel: bool = False):
         print(f"Processing directory {directory}")
@@ -97,8 +97,7 @@ class Generator:
                 process_data.return_single = False
 
         if describe_result.input_type is not None:
-            for name, arg in describe_result.input_type.elements.items(  # type: ignore
-            ):
+            for name, arg in describe_result.input_type.elements.items():
                 type_str = self.parse_type(
                     name,
                     arg.type,

@@ -17,7 +17,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pyright==1.1.414"]
+dev = ["ty==1.1.0"]
 
 [project.scripts]
 gel-pydantic-codegen = "gel_pydantic_codegen.__main__:cli"
@@ -32,9 +32,8 @@ build-backend = "hatchling.build"
 [tool.hatch.version]
 source = "vcs"
 
-[tool.pyright]
-pythonVersion = "3.11"
-reportDeprecated = true
+[tool.ty.rules]
+deprecated = "error"
 
 [tool.ruff.lint]
 extend-select = ["I"]
