@@ -13,7 +13,6 @@ dependencies = [
     "ruff>=0.1.2,<1",
     # runtime
     "pydantic>=2,<3",
-    "orjson>=3,<4",
 ]
 
 [dependency-groups]
